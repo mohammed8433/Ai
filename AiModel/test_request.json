@@ -1,0 +1,10 @@
+{
+  "year": 2018,
+  "present_price": 8.5,
+  "driven_kms": 30000,
+  "fuel_type": "Petrol",
+  "selling_type": "Dealer",
+  "transmission": "Manual",
+  "owner": 0,
+  "brand": "Toyota"
+}
